@@ -1,67 +1,89 @@
-
-<img src="tipografia.png" alt="Gerenciacão" width="250">
-
+<!-- Centraliza a marca e os botões de navegação. -->
 <div align="center">
 
-<!-- Salve a logo em profile/imagens/logo-gerenciacao.png e descomente a linha abaixo. -->
-<!-- <img src="imagens/logo-gerenciacao.png" alt="Logo do GerenciaCão" width="240"> -->
+<img src="images/tipografia.png" alt="GerenciaCão" width="400">
 
-### *Seu Cãopanheiro de bolso.*
+<p><strong>Seu Cãopanheiro de bolso.</strong></p>
 
-<img src="https://img.shields.io/badge/Status-Versão%20demonstrativa-8A470F?style=flat-square" alt="Status do projeto: versão demonstrativa">
-<img src="https://img.shields.io/badge/Plataforma-Android-267248?style=flat-square&logo=android&logoColor=white" alt="Plataforma Android">
+![Status do projeto](https://img.shields.io/badge/Status-Vers%C3%A3o%20demonstrativa-9A4B10?style=flat-square)
+![Plataforma Android](https://img.shields.io/badge/Plataforma-Android-267248?style=flat-square&logo=android&logoColor=white)
+![Demo Day PROA 2026](https://img.shields.io/badge/Demo%20Day-PROA%202026-4B2C1B?style=flat-square)
 
-<br><br>
-
-<a href="https://github.com/GerenciaCao/AppGerenciaC-o"><img src="https://img.shields.io/badge/Ver%20aplicativo-4B2C1B?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório do aplicativo"></a>
-<a href="#nosso-time"><img src="https://img.shields.io/badge/Conhecer%20o%20time-FFB21C?style=for-the-badge&labelColor=FFB21C" alt="Conhecer o time"></a>
+[![Ver aplicativo Android](https://img.shields.io/badge/Ver%20aplicativo-4B2C1B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GerenciaCao/AppGerenciaC-o)
+[![Conhecer o time](https://img.shields.io/badge/Conhecer%20o%20time-FFB21C?style=for-the-badge)](#nosso-time)
 
 </div>
 
+---
+
 > Mais organização para quem cuida de tantas vidas.
+
+<!-- Apresenta o problema e a proposta do aplicativo. -->
+<div align="center">
 
 ## 🐾 O projeto
 
-Quem cuida de um abrigo precisa saber quais animais têm vacina marcada, quais fichas precisam ser atualizadas e quanto entrou em doações. Quando essas informações ficam espalhadas entre cadernos, planilhas e conversas, acompanhar a rotina toma mais tempo.
+Quem cuida de um abrigo precisa acompanhar vacinas, consultas, visitas, doações e despesas. Quando tudo fica espalhado entre cadernos, planilhas e conversas, até descobrir qual bichinho tem consulta amanhã pode tomar tempo.
 
-O **GerenciaCão** nasceu no **Demo Day do Instituto PROA** para apoiar abrigos, ONGs de proteção animal e cuidadores independentes. Desenvolvemos um aplicativo Android que reúne essas informações e ajuda a equipe a dedicar mais tempo aos bichinhos.
+O **GerenciaCão** nasceu no **Demo Day do Instituto PROA** para ajudar abrigos, ONGs de proteção animal e cuidadores independentes a organizar essa rotina.
 
-## Nossa solução
+### Nossa solução
 
-- **Fichas dos animais:** cadastro com foto, dados do bichinho e status de disponibilidade.
-- **Agenda de cuidados:** consultas, vacinas, visitas e outros compromissos que podem ser vinculados a uma ficha.
-- **Finanças do abrigo:** registro de doações e despesas, resultado mensal e histórico de movimentações.
-- **Divulgação para adoção:** modelos que usam a foto e os dados do bichinho, com edição de texto e ajuste de enquadramento.
-- **Loja e serviços:** catálogo de produtos por categoria e vitrines de banho e tosa e clínicas veterinárias.
+Desenvolvemos um aplicativo Android com **fichas dos animais**, **agenda de cuidados** e **controle de doações e despesas**. A equipe também pode criar artes para divulgação de adoção e consultar vitrines de produtos e serviços para pets.
 
-O modo **Demonstração** permite explorar esses fluxos com dados de exemplo. As capturas de tela e as instruções para executar o projeto estão no [repositório do aplicativo](https://github.com/GerenciaCao/AppGerenciaC-o).
+Na tela de login, o botão **Demonstração** permite explorar o aplicativo com dados de exemplo. As capturas de tela e as instruções de execução estão no [repositório do aplicativo](https://github.com/GerenciaCao/AppGerenciaC-o).
 
-## 🛠️ Stack tecnológica
+</div>
+
+---
+
+<!-- Destaca como as funcionalidades se conectam. -->
+<div align="center">
+
+## 🛠️ Arquitetura e diferenciais técnicos
+
+### 1. Fichas conectadas à rotina do abrigo
+
+Compromissos, doações e despesas podem ser vinculados a um animal. Ao abrir um compromisso, a equipe pode consultar a ficha do bichinho diretamente dali.
+
+### 2. Artes de adoção a partir de modelos
+
+O aplicativo usa a foto e os dados da ficha selecionada para preencher um modelo de divulgação. A equipe pode escolher o modelo, editar o texto e ajustar o enquadramento antes de compartilhar.
+
+</div>
+
+---
+
+<!-- Centraliza a seção e a tabela de tecnologias. -->
+<div align="center">
+
+## Stack tecnológica
 
 | Área | Tecnologias |
 | --- | --- |
 | **Aplicativo Android** | ![Kotlin](https://img.shields.io/badge/Kotlin-6F42C1?style=for-the-badge&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-267248?style=for-the-badge&logo=android&logoColor=white) |
 | **Interface** | ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-245B8E?style=for-the-badge&logo=jetpackcompose&logoColor=white) ![Material 3](https://img.shields.io/badge/Material%203-245B8E?style=for-the-badge&logo=materialdesign&logoColor=white) |
-| **Design e prototipação** | ![Figma](https://img.shields.io/badge/Figma-8A470F?style=for-the-badge&logo=figma&logoColor=white) |
+| **Design e prototipação** | ![Figma](https://img.shields.io/badge/Figma-9A4B10?style=for-the-badge&logo=figma&logoColor=white) |
 | **Desenvolvimento** | ![Android Studio](https://img.shields.io/badge/Android%20Studio-267248?style=for-the-badge&logo=androidstudio&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-267248?style=for-the-badge&logo=gradle&logoColor=white) |
 | **Versionamento e documentação** | ![Git](https://img.shields.io/badge/Git-4B2C1B?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-4B2C1B?style=for-the-badge&logo=github&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-4B2C1B?style=for-the-badge&logo=confluence&logoColor=white) |
 
+</div>
+
+---
+
+<!-- Centraliza o título e deixa o parágrafo abaixo alinhado à esquerda. -->
+<div align="center">
+
 ## Nosso time
 
-Somos sete integrantes do Instituto PROA. Juntos, trabalhamos na concepção, no design, no desenvolvimento e na apresentação do GerenciaCão.
+</div>
 
-<!--
-Para adicionar uma foto, salve o arquivo em profile/imagens/time e substitua as iniciais por:
-<img src="imagens/time/emilly-keury.png" alt="Foto de Emilly Keury" width="48">
+Somos oito integrantes do **Instituto PROA**. Juntos, trabalhamos na concepção, no design, no desenvolvimento e na apresentação do GerenciaCão.
 
-Na coluna LinkedIn, substitua o traço pelo selo abaixo e troque URL_DO_PERFIL pelo link correto:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ver%20perfil-0A66C2?style=flat-square)](URL_DO_PERFIL)
--->
+<!-- Centraliza a tabela com as fotos, as funções e os perfis da equipe. -->
+<div align="center">
 
-Substitua a tabela do README por esta. Mantive os nomes dos arquivos e os links do LinkedIn que você mandou.
-
-<!-- Exibe a foto, a função e o LinkedIn de cada integrante. -->
-| Foto | Nome | Função Principal | LinkedIn |
+| Foto | Nome | Função principal | LinkedIn |
 | :---: | :--- | :--- | :---: |
 | <img src="images/emilly.png" width="50" alt="Foto de Emilly K."> | **Emilly K.** | Desenvolvedora / IA | [🔗 LinkedIn](https://www.linkedin.com/in/emilly-coelho-458857390) |
 | <img src="images/giovanna.jpg" width="50" alt="Foto de Giovanna F."> | **Giovanna F.** | Scrum Master / Marketing | [🔗 LinkedIn](https://www.linkedin.com/in/giovanna-fernandes-san/) |
@@ -72,5 +94,10 @@ Substitua a tabela do README por esta. Mantive os nomes dos arquivos e os links 
 | <img src="images/pedro.png" width="50" alt="Foto de Pedro H."> | **Pedro H.** | Desenvolvedor / IA | [🔗 LinkedIn](https://www.linkedin.com/in/p3dru/) |
 | <img src="images/thales.jpg" width="50" alt="Foto de Thales A."> | **Thales A.** | Desenvolvedor / Marketing | [🔗 LinkedIn](https://www.linkedin.com/in/thalesascarvalho/) |
 
+</div>
+
 ---
-<p align="center">Desenvolvido com 💙 e muito café pela Equipe GerenciaCão - Instituto PROA, 2026</p>
+
+<p align="center">
+  Desenvolvido pela <strong>Equipe GerenciaCão</strong> para o <strong>Demo Day do Instituto PROA, 2026</strong>. 🐾
+</p>
