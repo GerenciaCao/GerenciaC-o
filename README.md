@@ -54,6 +54,11 @@ O aplicativo usa a foto e os dados da ficha selecionada para preencher um modelo
 
 ---
 
+## Aplicativo em 3D
+
+<img src="gerenciacao-android-3d" alt="Aplicativo 3D" width="400">
+
+
 <!-- Centraliza a seção e a tabela de tecnologias. -->
 <div align="center">
 
@@ -91,7 +96,7 @@ Somos oito integrantes do **Instituto PROA**. Juntos, trabalhamos na concepção
 | <img src="images/Torino.png" width="50" alt="Foto de Lucas T."> | **Lucas T.** | Product Owner / Dados | [🔗 LinkedIn](https://www.linkedin.com/in/lucas-torino-91844843a) |
 | <img src="images/max.jpeg" width="50" alt="Foto de Max A."> | **Max A.** | Desenvolvedor / Marketing | [🔗 LinkedIn](https://www.linkedin.com/in/maxarthur/) |
 | <img src="images/Nikolas.png" width="50" alt="Foto de Nikolas S."> | **Nikolas S.** | Documentarista / Financeiro | [🔗 LinkedIn](https://www.linkedin.com/in/nikolaspsousa/) |
-| <img src="images/pedro.png" width="50" alt="Foto de Pedro H."> | **Pedro H.** | Desenvolvedor / IA | [🔗 LinkedIn](https://www.linkedin.com/in/p3dru/) |
+| <img src="images/pedro.jpg" width="50" alt="Foto de Pedro H."> | **Pedro H.** | Desenvolvedor / IA | [🔗 LinkedIn](https://www.linkedin.com/in/p3dru/) |
 | <img src="images/thales.jpg" width="50" alt="Foto de Thales A."> | **Thales A.** | Desenvolvedor / Marketing | [🔗 LinkedIn](https://www.linkedin.com/in/thalesascarvalho/) |
 
 </div>
