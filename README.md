@@ -1,5 +1,5 @@
 
-<img src="tipografia.png" alt="SOPRO Logo" width="250">
+<img src="tipografia.png" alt="Gerenciacão" width="250">
 
 <div align="center">
 
