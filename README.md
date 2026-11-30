@@ -54,12 +54,15 @@ O aplicativo usa a foto e os dados da ficha selecionada para preencher um modelo
 
 ---
 
-## Aplicativo em 3D
+<!-- Centraliza o título e o GIF do aplicativo. -->
+<h2 align="center">Aplicativo em 3D</h2>
 
-<img src="gerenciacao-android-3d" alt="Aplicativo 3D" width="400">
+<p align="center">
+  <img src="/images/gerenciacao-android-tresd.gif" alt="GerenciaCão em um celular Android girando em 3D" width="520">
+</p>
 
 
-<!-- Centraliza a seção e a tabela de tecnologias. -->
+
 <div align="center">
 
 ## Stack tecnológica
